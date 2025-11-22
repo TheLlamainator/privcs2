@@ -1,0 +1,10 @@
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\obj\Debug\thestolenone.csproj.AssemblyReference.cache
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\obj\Debug\thestolenone.Properties.Resources.resources
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\obj\Debug\thestolenone.csproj.GenerateResource.cache
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\obj\Debug\thestolenone.csproj.CoreCompileInputs.cache
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\bin\Debug\thestolenone.exe.config
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\bin\Debug\thestolenone.exe
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\bin\Debug\thestolenone.pdb
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\obj\Debug\thestolenone.exe
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\obj\Debug\thestolenone.pdb
+C:\Users\llama\Documents\stolencheat\compile\thestolenone\thestolenone\obj\Debug\thestolenone.exe.config
